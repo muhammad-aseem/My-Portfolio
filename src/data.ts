@@ -59,7 +59,7 @@ export const projects: Project[] = [
     detail:
       "A Python command-line program that takes a bill amount, tip percentage and number of people, then calculates each person’s share, rounded to two decimal places.",
     tech: ["Python", "Arithmetic", "User input"],
-    repo: "https://github.com/muhammad-aseem/Tip-Calculator",
+    repo: "https://github.com/muhammad-aseem/My-Python-Journey/blob/main/Tip-Calculator/Main.py",
     outcomes: [
       "Numeric input and type conversion",
       "Tip percentage calculations",
@@ -86,7 +86,7 @@ export const projects: Project[] = [
     detail:
       "A Python ordering exercise that calculates a pizza price using size, pepperoni and extra cheese choices. It demonstrates conditional logic and input handling in the terminal.",
     tech: ["Python", "Conditionals", "User input"],
-    repo: "https://github.com/muhammad-aseem/pizza-delivery-program",
+    repo: "https://github.com/muhammad-aseem/My-Python-Journey/blob/main/pizza-delivery-program/main.py",
     outcomes: [
       "Size-based pricing",
       "Conditional topping charges",
@@ -113,7 +113,7 @@ export const projects: Project[] = [
     detail:
       "A Python ticket-price calculator that checks height eligibility, applies age-based fares and adds an optional photo charge. A practical exercise in branching logic.",
     tech: ["Python", "Conditionals", "Arithmetic"],
-    repo: "https://github.com/muhammad-aseem/Rollercoaster-Ticket",
+    repo: "https://github.com/muhammad-aseem/My-Python-Journey/blob/main/Rollercoaster-Ticket/main.py",
     outcomes: [
       "Minimum height eligibility check",
       "Age-based ticket prices",
